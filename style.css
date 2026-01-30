@@ -1,0 +1,124 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    width: 430px;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #333;
+}
+
+label {
+    margin-top: 14px;
+    font-size: 14px;
+    color: #444;
+    font-weight: 600;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    border-radius: 6px;
+    border: 1.5px solid #ccc;
+    transition: 0.3s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #667eea;
+    outline: none;
+}
+
+textarea {
+    resize: none;
+    height: 70px;
+}
+
+.gender {
+    display: flex;
+    gap: 15px;
+    margin-top: 6px;
+}
+
+.gender input {
+    width: auto;
+}
+
+.error {
+    font-size: 12px;
+    color: red;
+}
+
+input.error-border,
+select.error-border,
+textarea.error-border {
+    border-color: red;
+}
+
+#passwordStrength {
+    font-size: 12px;
+    margin-top: 4px;
+    font-weight: 600;
+}
+
+.terms {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+#formMessage {
+    text-align: center;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.success {
+    color: green;
+}
+
+.failure {
+    color: red;
+}
+
+button {
+    width: 100%;
+    margin-top: 25px;
+    padding: 12px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover:enabled {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+button:disabled {
+    background: #aaa;
+    cursor: not-allowed;
+}
